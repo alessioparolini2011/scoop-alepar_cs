@@ -1,0 +1,21 @@
+{
+  "version": "0.5.1",
+  "description": "A lightweight CLI tool to scan your code projects!",
+  "license":"Apache-2.0",
+  "homepage": "https://github.com/alessioparolini2011/pxray",
+  "architecture" : {
+    "64bit": {
+      "url": "https://github.com/alessioparolini2011/pxray/releases/download/v0.5.1/pxray-x86_64-pc-windows-msvc.zip",
+      "hash": "7fbecd14936dba6dceac04409375545153dea7ded2bf472b8355d23f9330974d"
+    }
+  },
+  "bin": "pxray.exe",
+  "checkver": "github",
+  "autoupdate" : {
+    "architecture": {
+      "64bit": {
+        "url" : "https://github.com/alessioparolini2011/pxray/releases/download/v$version/pxray-x86_64-pc-windows-msvc.zip"
+      }
+    }
+  }
+}
